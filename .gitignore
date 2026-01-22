@@ -1,0 +1,17 @@
+/home/labadmin/LabFiles/evaluating-deployment-options/.venvs
+.venvs
+.venv/lib/python3.10/site-packages/altair/_magics.py
+.venv/*
+.venv/bin
+.venv/bin/activate
+.venv/bin/activate.csh
+.venv/bin/activate.fish
+.venv/bin/Activate.ps1
+.venv/bin/f2py
+.venv/bin/hf
+.venv/bin/huggingface-cli
+.venv/bin/isympy
+.venv/bin/jsonschema
+.venv/bin/normalizer
+.venv/bin/numpy-config
+.venv/bin/*
